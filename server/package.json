@@ -1,0 +1,28 @@
+{
+  "name": "realtime-collab-editor-server",
+  "version": "1.0.0",
+  "description": "Backend for real-time collaborative code editor (Socket.io + Redis Pub/Sub + MongoDB + JWT)",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "loadtest": "node scripts/loadTest.js"
+  },
+  "dependencies": {
+    "@socket.io/redis-adapter": "^8.3.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.0",
+    "nanoid": "^3.3.7",
+    "redis": "^4.7.0",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "socket.io-client": "^4.7.5"
+  }
+}
